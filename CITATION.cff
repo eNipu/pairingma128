@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "pairingma128: Efficient Optimal Ate Pairing at 128-Bit Security Level"
+type: software
+authors:
+  - family-names: Khandaker
+    given-names: Md. Al-Amin
+license: MIT
+repository-code: "https://github.com/eNipu/pairingma128"
+preferred-citation:
+  type: conference-paper
+  title: "Efficient Optimal Ate Pairing at 128-Bit Security Level"
+  authors:
+    - family-names: Khandaker
+      given-names: Md. Al-Amin
+    - family-names: Nanjo
+      given-names: Yuki
+    - family-names: Ghammam
+      given-names: Loubna
+    - family-names: Duquesne
+      given-names: Sylvain
+    - family-names: Nogami
+      given-names: Yasuyuki
+    - family-names: Kodera
+      given-names: Yuta
+  collection-title: "Progress in Cryptology - INDOCRYPT 2017"
+  publisher:
+    name: Springer
+  year: 2017
+  pages: "186-205"
+  doi: "10.1007/978-3-319-71667-1_10"
