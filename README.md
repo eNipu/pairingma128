@@ -154,3 +154,7 @@ All three curves are refactored into decoupled modules, all math suites pass
 checks confirm the split objects expose the same globals as the original
 monoliths. This is research/reference code; it has not been audited and is not
 intended for production use.
+
+## Licence
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
